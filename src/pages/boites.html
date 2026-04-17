@@ -1,132 +1,158 @@
-<!-- Exercice 1 — Comprendre la structure
+<!DOCTYPE html>
+<html lang="en">
 
-Crée une div avec :
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/global.css">
+</head>
 
-largeur : 200px
-hauteur : 100px
-fond : bleu
+<body>
+    <!-- Exercice 1 — Comprendre la structure
+
+ Crée une div avec :
+
+ largeur : 200px
+ hauteur : 100px
+ fond : bleu
 
  Ajoute :
 
-padding: 20px
-border: 5px solid black
-margin: 30px
+ padding: 20px
+ border: 5px solid black
+ margin: 30px
 
  Question : quelle est la taille totale occupée par l’élément ?
+la taille totale occupée par l'élément est de 355px
+ Exercice 2 — Box sizing
 
-Exercice 2 — Box sizing
-
-Reprends l’exercice 1.
-
- Ajoute :
-
-box-sizing: border-box;
-
-Question : qu’est-ce qui change concrètement sur le rendu et pourquoi ?
-
-Exercice 3 — Padding asymétrique
-
-Crée un bouton (button ou div) avec :
-
-texte centré
-
-Applique :
-
-padding: 10px 30px 5px 50px;
-
-Objectif : comprendre la logique top / right / bottom / left
-
-Exercice 4 — Margin collapsing
-
-Crée deux div empilées verticalement :
-
-chacune avec margin: 50px
-
-Question : pourquoi l’espace entre les deux n’est pas 100px ?
-
-Exercice 5 — Centrage horizontal
-
-Crée une div de 300px de largeur.
-
-Centre-la horizontalement dans la page avec :
-
-margin: 0 auto;
-
-Question : pourquoi ça ne marche que dans certains cas ?
-
-Exercice 6 — Bordures avancées
-
-Crée une carte (card) avec :
-
-border: 2px solid black
+ Reprends l’exercice 1.
 
  Ajoute :
 
-border-radius: 10px
-padding: 20px
+ box-sizing: border-box;
 
-Objectif : comprendre l’impact visuel du box model sur les composants UI
+ Question : qu’est-ce qui change concrètement sur le rendu et pourquoi ?
+je constate que la boite a rétréci, du moins son contenu.
+ Exercice 3 — Padding asymétrique
+
+ Crée un bouton (button ou div) avec :
+
+ texte centré
+
+ Applique :
+
+ padding: 10px 30px 5px 50px;
+
+ Objectif : comprendre la logique top / right / bottom / left
+
+ Exercice 4 — Margin collapsing
+
+ Crée deux div empilées verticalement :
+
+ chacune avec margin: 50px
+
+ Question : pourquoi l’espace entre les deux n’est pas 100px ?
+les deux marges des deux boites ont fusionné en l'absence de la propriété display: flex
+ Exercice 5 — Centrage horizontal
+
+ Crée une div de 300px de largeur.
+
+ Centre-la horizontalement dans la page avec :
+
+ margin: 0 auto;
+
+ Question : pourquoi ça ne marche que dans certains cas ?
+
+ Exercice 6 — Bordures avancées
+
+ Crée une carte (card) avec :
+
+ border: 2px solid black
+
+ Ajoute :
+
+ border-radius: 10px
+ padding: 20px
+
+ Objectif : comprendre l’impact visuel du box model sur les composants UI
 
  Exercice 7 — Débordement (overflow)
 
-Crée une div :
+ Crée une div :
 
-hauteur : 100px
-contenu texte très long
+ hauteur : 100px
+ contenu texte très long
 
  Teste :
 
-overflow: hidden;
-overflow: scroll;
-overflow: auto;
+ overflow: hidden;
+ overflow: scroll;
+ overflow: auto;
 
-Analyse le comportement de chaque valeur
+ A nalyse le comportement de chaque valeur
 
-Exercice 8 — Box model et inline vs block
+ Exercice 8 — Box model et inline vs block
 
-Crée :
+ Crée :
 
-un span
-une div
+ un span
+ une div
 
-Applique les mêmes propriétés :
+ Applique les mêmes propriétés :
 
-width: 200px;
-padding: 20px;
-margin: 20px;
-border: 2px solid;
+ width: 200px;
+ padding: 20px;
+ margin: 20px;
+ border: 2px solid;
 
-Question : pourquoi les comportements sont différents ?
+ Question : pourquoi les comportements sont différents ?
 
-Exercice 9 — Calcul de layout
+ Exercice 9 — Calcul de layout
 
-Crée 3 colonnes côte à côte avec :
+ Crée 3 colonnes côte à côte avec :
 
-width: 33.33%;
-padding: 20px;
-border: 2px solid;
+ width: 33.33%;
+ padding: 20px;
+ border: 2px solid;
 
-Problème : ça casse la ligne.
+ Problème : ça casse la ligne.
 
-Corrige avec :
+ Corrige avec :
 
-box-sizing: border-box;
+ box-sizing: border-box;
 
-Objectif : comprendre les bugs classiques de layout
+ Objectif : comprendre les bugs classiques de layout
 
-Exercice 10 — Mini composant UI
+ Exercice 10 — Mini composant UI
 
-Crée une carte produit avec :
+ Crée une carte produit avec :
 
-image
-titre
-description
-bouton
+ image
+ titre
+ description
+ bouton
 
-Contraintes :
+ Contraintes :
+ 
 
-espacement propre avec padding
-séparation entre cartes avec margin
-bordure + arrondi
+ espacement propre avec padding
+ séparation entre cartes avec margin
+ bordure + arrondi
 
-Objectif : appliquer le box model dans un cas réel -->
+ Objectif : appliquer le box model dans un cas réel -->
+<main>
+    <div class="bloc1"></div>
+    <div class="bloc2"></div>
+    <button>texte centré</button>
+    <div class="container">
+        <div class="bloc3"></div>
+        <div class="bloc4"></div>
+    </div>
+    <div class="bloc5"></div>
+</main>
+
+</body>
+
+</html>

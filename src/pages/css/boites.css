@@ -1,0 +1,41 @@
+.bloc1{
+    border: 5px solid black;
+    width: 200px;
+    height: 100px;
+    background-color: blue;
+    padding: 20px;
+    margin: 30px;
+}
+.bloc2{
+     border: 5px solid black;
+    width: 200px;
+    height: 100px;
+    background-color: red;
+    padding: 20px;
+    margin: 30px;
+    box-sizing: border-box;
+}
+button{
+    padding: 10px 30px 5px 50px;
+}
+.bloc3{
+    width: 200px;
+    height: 200px;
+    background-color: green;
+    margin: 50px;
+}
+.bloc4{
+    width: 200px;
+    height: 200px;
+    background-color: gray;
+    margin: 50px;
+}
+.container{
+    flex-direction: column;
+
+}
+.bloc5{
+    width: 300px;
+    margin: 0 auto;
+    border: 2px solid black;
+}

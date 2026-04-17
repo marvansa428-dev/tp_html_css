@@ -1,0 +1,27 @@
+nav{
+    width: 100%;
+    height: 100px;
+    background-color: rgb(245, 222, 159);
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    border-radius: 20px;
+}
+nav ul{
+    text-align: center;
+    display: flex;
+    gap: 150px;
+    list-style: none;
+}
+nav a{
+    display: flex;
+    text-decoration: none;
+    color: white;
+    width: 100%;
+    height: 30px;
+    background-color: rgb(160, 157, 157);
+    border-radius: 5px;
+}
+nav a:hover{
+    background-color: rgb(36, 33, 33);
+}
