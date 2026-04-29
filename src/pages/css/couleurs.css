@@ -1,0 +1,68 @@
+.color{
+    color: red;
+}
+/*couleur de fond*/
+body{
+  background: linear-gradient(to right, #22c1c3, #fa7d08, #331403);  
+}
+/*couleur de fond*/
+.nom{
+    color: rgb(22, 22, 97);
+}
+.hex{
+    color: #3498db;
+}
+.titre2{
+    color: rgb(22, 163, 57);
+}
+.us{
+    width: 300px;
+    height: 200px;
+    background-color: hsl(0, 90%,50%);
+    color: rgb(27, 26, 26);
+}
+.btn:hover{
+    background-color: green;
+}
+.nuances{
+    display: flex;
+    width: 30%;
+    height: 70px;
+    border: 1px solid black;
+    flex: 1;
+    gap: 5px;
+    
+
+}
+.nuance1{
+    width: 30%;
+    display: flex;
+    background-color: #331403;
+}
+.nuance2{
+    width: 30%;
+    background-color: #fa7d08;
+}
+.nuance3{
+    width: 30%;
+    background-color: rgb(77, 70, 70);
+}
+.nuance4{
+    width: 30%;
+    background-color: black;
+}
+.nuance5{
+    width: 30%;
+    background-color: blanchedalmond;
+}
+.card{
+    width: 300px;
+    height: 200px;
+    border: 1px solid black;
+    box-sizing: border-box;
+    background: white;
+    padding: 5px;
+}
+button:hover{
+    background-color: #5545e4;
+}

@@ -1,6 +1,7 @@
-@import url(./boites.css);
+@import url(./boite.css);
 @import url(./couleurs.css);
-@import url(./fond_bordure.css);
-@import url(./selecteur.css);
+@import url(/fond_bordure.css);
 @import url(./textes.css);
 @import url(./unites.css);
+@import url(./selecteur.css);
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');

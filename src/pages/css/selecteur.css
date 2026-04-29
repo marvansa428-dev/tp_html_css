@@ -1,0 +1,53 @@
+#title {
+    color: red;
+    text-transform: uppercase;
+}
+#selecteurs{
+    color: blue;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+p{
+    color: green;
+}
+#red_text{
+    color: red;
+}
+#style_1 ~ p{
+    color: orangered;
+    background-color: grey;
+}
+input::placeholder{
+    color: brown;
+    background-color: yellow;
+}
+li:first-child{
+    background-color: green;
+    color: red;
+}
+li:last-child{
+    background-color: rgb(41, 177, 240);
+    color: blueviolet;
+}
+li:nth-child(even){
+    background-color: grey;
+    color: grey;
+}
+li:nth-child(odd){
+    background-color: black;
+    color: red;
+}
+h3 + p{
+    color: orangered;
+    background-color: blue;
+} 
+.description + p{
+    color: rgb(54, 42, 6);
+    background-color: rgb(20, 167, 252);
+}
+h3{
+    background-color: red;
+}

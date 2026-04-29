@@ -1,0 +1,51 @@
+body{
+    font-family: share tech, sans-serif;
+}
+
+p{
+    font-size: 18px;
+    font-family: sans-serif;
+    color: rgb(231, 87, 34);
+}
+h1{
+    text-transform: uppercase;
+    font-weight: bold;
+}
+.txt{
+    font-style: italic;
+    color: black;
+}
+.container{
+    width: 500px;
+    height: 250px;
+    display: flex;
+    text-align: center;
+    color: black;
+}
+.txt4{
+    line-height: 50px;
+}
+h4{
+    letter-spacing: 5px;
+}
+.txt5{
+    word-spacing: 30px;
+}
+.para{
+    text-decoration: none;
+}
+.h5{
+    text-shadow: 2px 2px 4px blue;
+}
+.card{
+    width: 500px;
+    height: 200px;
+    border: 1px solid black;
+    word-spacing: 20px;
+}
+.card-link:hover{
+    background-color: rgb(248, 21, 59);
+    color: green;
+}
+
+
