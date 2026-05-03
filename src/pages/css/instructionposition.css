@@ -1,0 +1,104 @@
+.contain{
+    background-color: blue;
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+    margin: 2px;
+    position: static;
+}
+.bloc_rltv{
+    width: 300px;
+    height: 200px;
+    border: 1px solid green;
+    position: relative;
+    top: 20px;
+    left: 30px;
+}
+.div{
+    width: 100px;
+    height: 200px;
+    border: 1px solid goldenrod;
+    position: relative;
+}
+.red{
+    background-color: red;
+    z-index: 2;
+}
+.green{
+    background-color: green;
+    top: -50px;
+    left: 50px;
+    z-index: 1;
+}
+.parent{
+    width: 300px;
+    height: 200px;
+    position: relative;
+    border: 1px solid purple;
+    background-color: orange;
+}
+.child{
+    width: 100px;
+    height: 100px;
+    border: 1px solid black;
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: grey;
+}
+.card{
+    background-color: brown;
+    width: 300px;
+    height: 200px;
+    border: 1px solid black;
+    position: relative;
+}
+.badge{
+    padding: 10px 10px;
+    background-color: white;
+    position: absolute;
+    top: 15px;
+    right: 15px;
+
+}
+.conteneur{
+    width: 300px;
+    height: 200px;
+    border: 1px solid red;
+    background-color: rgb(30, 201, 67);
+    position: relative;
+}
+.element{
+    top: 50%;
+    left: 50%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    background-color: white;
+}
+.navbar{
+    width: 100%;
+    height: 100px;
+    position: fixed;
+    top: 0;
+    background-color: rgb(227, 252, 9);
+}
+button{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+.header{
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    font-weight: bold;
+    background-color: rgb(11, 78, 50);
+}
+.defilement{
+    height: 2000px;
+}

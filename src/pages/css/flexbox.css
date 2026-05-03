@@ -1,0 +1,108 @@
+.container-flex{
+    height: 100vh;
+    background-color: rgb(92, 114, 12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.box{
+    padding: 20px;
+    background: grey;
+    border-radius: 5px;
+}
+.navflex{
+    width: 100%;
+    border-radius: 5px;
+    height: 100px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    padding: 5px;
+    border: 1px solid grey;
+    background-color: rgb(38, 1, 49);
+}
+#flexliens{
+    display: flex;
+    gap: 200px;
+}
+.navflex a {
+    text-decoration: none;
+}
+.cardflex{
+    width: 400px;
+    padding: 10px;
+    border-radius: 10px;
+    flex-direction: column;
+    background-color: rgb(179, 40, 116);
+    justify-content: space-between;
+}
+.container-central{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px;
+    border: 2px solid brown;
+
+}
+.flex{
+    width: 150px;
+    height: 100px;
+    align-items: center;
+    justify-content: center;
+    display: flex ;
+}
+.divflex{
+    height: 100px;
+    border: 1px solid purple;
+    justify-content: space-between;
+}
+.bloc{
+    width: 150px;
+    background-color: green;
+}
+.container-it{
+    height: 400px;
+    display: flex;
+    flex-wrap: wrap;
+    border: 1px solid black;
+    align-items: center;
+}
+.it{
+    width: 150px;
+    height: 50px;
+    margin: 5px;
+    background-color: red;
+    align-content: center;
+}
+.dashboard{
+    height: 100vh;
+    display: flex;
+}
+.sidebar{
+    width: 250px;
+    background-color: brown;
+
+}
+.content{
+    flex-grow: 1;
+    background-color: aqua;
+
+}
+.numéros{
+    display: flex;
+}
+.numéro:nth-child(5){
+    order:-1;
+}
+.content-grow{
+    display: flex;
+    width: 90%;
+}
+.box{
+    border: 1px solid black;
+    flex-grow: 1;
+}
+.milieu{
+    flex-grow: 2;
+    background-color: blue;
+}

@@ -1,0 +1,12 @@
+.sticky-header{
+    position: sticky;
+    top: 0;
+    background-color: rgb(86, 86, 243);
+    padding: 1rem;
+    z-index: 1000;
+
+}
+.zone-scroll{
+    height: 2000px;
+    background-color: rgb(252, 143, 9);
+}

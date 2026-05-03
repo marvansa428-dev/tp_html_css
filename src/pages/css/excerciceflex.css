@@ -1,0 +1,35 @@
+#flex{
+    margin: 0;
+    flex-direction: column;
+    display: flex;
+    min-height: 100vh;
+}
+header, footer{
+    background-color: rgb(10, 10, 105);
+    text-align: center;
+    padding: 20px;
+}
+.colonne{
+    border: 1px solid rgb(15, 71, 15);
+    padding: 20px;
+    text-align: center;
+}
+.center{
+    display: flex;
+    flex:1;
+    flex-direction: column;
+    gap: 10px;
+}
+@media (min-width: 768px) {
+    .center{
+        flex-direction: row;
+    }
+    .side{
+        flex: 1;
+        background-color: red;
+    }
+    .middle{
+        flex:2;
+        background-color: green;
+    }
+}
